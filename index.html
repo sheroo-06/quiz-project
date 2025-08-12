@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container" id="start-box">
+    <h1 class="logo"> 🧾quiz<a>t</a>a</h1>
+    <h2>Welcome to the Quiz Game</h2>
+    <input type="text" id="username" placeholder="Enter your name" />
+    <h3>Select a subject:</h3>
+    <button onclick="startQuiz('cpp')">C++</button>
+    <button onclick="startQuiz('ict')">ICT</button>
+  </div>
+
+  <div class="container" id="quiz-box">
+    <h2 id="subject-title"></h2>
+    <div class="quiz-wrapper">
+      <div class="quiz-content">
+        <p class="question-text" id="question-text"></p>
+        <div class="options" id="options"></div>
+      </div>
+      <div class="quiz-image">
+        <img src="" alt="Question Image" id="question-img" />
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="result-box">
+    <h2>Quiz Result</h2>
+    <p id="user-name"></p>
+    <p id="score"></p>
+    <p id="percentage"></p>
+    <p id="status"></p>
+    <button onclick="location.reload()">Try Again</button>
+  </div>
+
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>
